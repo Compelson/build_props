@@ -10,7 +10,12 @@
   <ItemDefinitionGroup>
     <ClCompile>
       <AdditionalIncludeDirectories>$(ME_SUPPORT);$(ME_SUPPORT)\Include;$(QME_SUPPORT)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName)-$(PlatformToolset).pdb</ProgramDatabaseFile>
+    </Link>
     <Lib>
       <AdditionalLibraryDirectories>$(ME_SUPPORT)\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Lib>
